@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { profile, social } from '../data.js'
+import profile from '../../content/techne/profile.json'
 import SocialIcons from './SocialIcons.jsx'
 
 export default function TechneFooter({ reaperHidden = false, onBringBackReaper }) {
@@ -11,7 +11,7 @@ export default function TechneFooter({ reaperHidden = false, onBringBackReaper }
           <span className="tfooter__mark">{'</>'}</span>
           <div>
             <strong>{profile.name}</strong>
-            <p>Full-Stack Developer · Musician · Educator</p>
+            <p>{profile.footerTagline}</p>
           </div>
         </div>
 
@@ -28,7 +28,7 @@ export default function TechneFooter({ reaperHidden = false, onBringBackReaper }
         </nav>
 
         <div className="tfooter__right">
-          <SocialIcons items={social} />
+          <SocialIcons items={profile.social} />
           <Link to="/" className="tfooter__home">
             ← Back to landing
           </Link>

@@ -1,53 +1,26 @@
 import Reveal from '../components/Reveal.jsx'
 import QuoteBlock from '../components/QuoteBlock.jsx'
+import RichText from '../../shared/RichText.jsx'
+import content from '../../content/musica/background.json'
 import './Background.css'
 
-// Paste a quote here to show it under the page title (leave empty to hide).
-const QUOTE = ''
-const QUOTE_AUTHOR = ''
-
-const CHAPTERS = [
-  {
-    year: 'The Beginning',
-    title: 'A hand-me-down trumpet',
-    body: 'It began in the third grade with a hand-me-down trumpet and a hunger to learn everything I could about music. Early ensembles taught me how individual parts lock into something far bigger than any one player.',
-  },
-  {
-    year: 'The Field',
-    title: 'Finding the marching arts',
-    body: 'Marching band reframed everything. Here, music wasn’t just heard, it was seen. Visual design, drill, and choreography became as important to me as the notes themselves.',
-  },
-  {
-    year: 'The Craft',
-    title: 'From performer to designer',
-    body: 'Years of performing became years of designing. I learned to chart drill, arrange for ensembles, and shape a show’s emotional arc from the first downbeat to the closing hit.',
-  },
-  {
-    year: 'Today',
-    title: 'Performing, designing, giving back',
-    body: 'Now I split my time between the stage, the design table, and the classroom as well as I serve as New Jersey State Director for Taps for Veterans, honoring those who served with live Taps. It’s all one thing: passing on the discipline, creativity, and meaning that music gave me.',
-  },
-]
+const { header } = content
 
 export default function Background() {
   return (
     <>
       <header className="m-pagehead">
-        <Reveal as="p" className="m-eyebrow">About</Reveal>
-        <QuoteBlock
-          as="h1"
-          quote={ '"Without music, life would be a mistake."' }
-          author="Nietzsche"
-        />
-        <Reveal as="p" className="m-lead" delay={ 0.1 }>
-          Performer, designer, teacher, lifelong learner.
+        <Reveal as="p" className="m-eyebrow">{header.eyebrow}</Reveal>
+        <QuoteBlock as="h1" quote={header.quote} author={header.quoteAuthor} />
+        <Reveal as="p" className="m-lead" delay={0.1}>
+          <RichText text={header.lead} />
         </Reveal>
       </header>
 
       <section className="m-section" style={{ paddingTop: 0 }}>
         <div className="m-container">
           <div className="bg-chapters">
-            {CHAPTERS.map((c, i) => (
+            {content.chapters.map((c, i) => (
               <Reveal
                 key={c.title}
                 className="bg-chapter"
@@ -56,15 +29,14 @@ export default function Background() {
               >
                 <span className="bg-chapter__year">{c.year}</span>
                 <h3 className="bg-chapter__title">{c.title}</h3>
-                <p>{c.body}</p>
+                <p><RichText text={c.body} /></p>
               </Reveal>
             ))}
           </div>
 
           <Reveal className="bg-quote">
             <p>
-              “Music is the silence between the notes, and the marching arts taught
-              me that the space between performers tells just as much of the story.”
+              <RichText text={content.closingQuote} />
             </p>
           </Reveal>
         </div>

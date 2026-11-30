@@ -1,23 +1,25 @@
 import Reveal from '../../musica/components/Reveal.jsx'
-import { experience } from '../data.js'
+import RichText from '../../shared/RichText.jsx'
+import content from '../../content/techne/experience.json'
+
+const { header, items } = content
 
 export default function Experience() {
   return (
     <>
       <header className="m-pagehead">
-        <Reveal as="p" className="m-eyebrow">Experience</Reveal>
-        <Reveal as="h1" delay={0.05}>Building &amp; shipping</Reveal>
+        <Reveal as="p" className="m-eyebrow">{header.eyebrow}</Reveal>
+        <Reveal as="h1" delay={0.05}>{header.title}</Reveal>
         <div className="m-divider" />
         <Reveal as="p" className="m-lead" delay={0.1}>
-          Hands-on development work from production software to community-driven
-          open-source projects.
+          <RichText text={header.lead} />
         </Reveal>
       </header>
 
       <section className="m-section" style={{ paddingTop: 0 }}>
         <div className="m-container">
           <div className="m-timeline">
-            {experience.map((x, i) => (
+            {items.map((x, i) => (
               <Reveal key={x.role + x.org} className="m-tl-item" from="left" delay={i * 0.08}>
                 <span className="m-tl-date">{x.date}</span>
                 <h3>{x.role}</h3>
@@ -27,7 +29,7 @@ export default function Experience() {
                     {x.type}
                   </span>
                 </p>
-                <p>{x.body}</p>
+                <p><RichText text={x.body} /></p>
               </Reveal>
             ))}
           </div>

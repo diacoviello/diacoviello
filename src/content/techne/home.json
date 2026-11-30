@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "eyebrow": "< Techné / Developer >",
+    "typePrefix": "I’m",
+    "primaryButton": "View projects",
+    "resumeButton": "Resume ↗"
+  },
+  "work": {
+    "kicker": "Selected work",
+    "title": "A few things I’ve built",
+    "moreButton": "See all projects →"
+  },
+  "cross": {
+    "title": "Also a musician & drill designer",
+    "body": "The yin to this yang: performance, marching-arts design, and music education live on the La Música side.",
+    "button": "Cross to La Música →"
+  }
+}

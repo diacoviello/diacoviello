@@ -1,0 +1,48 @@
+{
+  "header": {
+    "eyebrow": "About",
+    "quote": "“Music in the soul can be heard by the universe.”",
+    "quoteAuthor": "Lao Tzu",
+    "lead": "Performer, designer, teacher, lifelong learner."
+  },
+  "drill": {
+    "title": "Drill Design Examples",
+    "lead": "Full shows & features I designed",
+    "items": [
+      {
+        "title": "\"Disarray\" — Full Show",
+        "meta": "Mahwah Marching Thunderbirds · 2016",
+        "body": "A Class: \"Disarray\" is a show title playing off one of the main musical themes \"Dis Irae\"",
+        "tag": "Full Show video",
+        "youtube": "DZiOiexBSWc"
+      },
+      {
+        "title": "\"Wonder\" - Opener",
+        "meta": "Riverdell High School · 2022",
+        "body": "Exhibition Class: Show music includes music by Stevie Wonder.",
+        "tag": "Opener video",
+        "youtube": "7hyN5KdFt0Q"
+      },
+      {
+        "title": "\"Ragnarok\" — Full Show",
+        "meta": "Wayne Valley HS · 2022",
+        "body": "Open Class State Champions: This show explores the Norse mythology of Ragnarok, the end of the world.",
+        "tag": "Full Show video",
+        "youtube": "6rvSjQOJSeI"
+      },
+      {
+        "title": "\"Nova\" — Full Show",
+        "meta": "Wayne Valley HS · 2021",
+        "body": "Open Class State Champions: This show explores the concept of a supernova, the death of a star. The band had no colorguard members this year, so we had to get creative...",
+        "tag": "Full Show video",
+        "youtube": "RN6oH_5aU8k"
+      }
+    ]
+  },
+  "performances": {
+    "title": "Performances",
+    "lead": "Live recordings from stage and field",
+    "items": []
+  },
+  "note": "Want drill design for your ensemble, or a custom arrangement? [Get in touch →](/lamusica/contact)"
+}

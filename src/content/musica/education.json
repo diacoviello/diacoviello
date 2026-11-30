@@ -1,0 +1,41 @@
+{
+  "header": {
+    "eyebrow": "Education",
+    "quote": "\"Music has a power of forming the character & should therefore be introduced into the education of the young.\"",
+    "quoteAuthor": "Aristotle",
+    "lead": ""
+  },
+  "degrees": {
+    "kicker": "Academic path",
+    "title": "Degrees & study",
+    "items": [
+      {
+        "date": "2007 — 2012",
+        "title": "Bachelor of Music in Trumpet & Music Education, minor in Philosophy",
+        "org": "William Paterson University",
+        "body": "Comprehensive training in theory, history, performance, and music education. "
+      }
+    ]
+  },
+  "certifications": {
+    "kicker": "Beyond the degree",
+    "title": "Certifications & continued training",
+    "items": [
+      {
+        "icon": "🎓",
+        "title": "NJ State Teaching Certification in Music",
+        "body": "State / district music education certification for K–12 instruction."
+      },
+      {
+        "icon": "🥁",
+        "title": "Marching Arts Clinics",
+        "body": "Continuing education through DCI / WGI-style clinics and design workshops."
+      },
+      {
+        "icon": "📜",
+        "title": "Adjudication Certification",
+        "body": "Certified to judge and adjudicate marching band and music performance in USBands and TOB/TIA."
+      }
+    ]
+  }
+}

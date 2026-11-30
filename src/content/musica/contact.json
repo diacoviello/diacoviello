@@ -1,0 +1,20 @@
+{
+  "header": {
+    "eyebrow": "Contact",
+    "title": "Let’s make music",
+    "quote": "",
+    "quoteAuthor": "",
+    "lead": "Drill for your ensemble, an arrangement, lessons, or a performance — tell me what you have in mind."
+  },
+  "aside": {
+    "title": "Get in touch",
+    "body": "Whether you’re a director planning next season’s show or a student looking for lessons, send a note and I’ll get back to you."
+  },
+  "topics": [
+    "Drill design",
+    "Custom arrangement",
+    "Private lessons",
+    "Performance / booking",
+    "Something else"
+  ]
+}

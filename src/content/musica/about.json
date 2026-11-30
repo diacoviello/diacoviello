@@ -1,0 +1,53 @@
+{
+  "header": {
+    "eyebrow": "About",
+    "quote": "\"Without music to decorate it, time is just a bunch of boring production deadlines or dates by which bills must be paid.\"",
+    "quoteAuthor": "Frank Zappa",
+    "lead": "Performer, designer, teacher, lifelong learner."
+  },
+  "portraitTag": "D. Iacoviello",
+  "paragraphs": [
+    "I’m a professional musician and marching-arts drill designer whose work lives at the intersection of *performance*, *education*, *pedagogy*, and *visual design*. Whether I’m on a stage, in a classroom, or charting a closing set for a competitive marching ensemble, the goal is to create memorable musical experiences for students and audience members alike.",
+    "My journey began with a hand-me down trumpet in the 3rd grade and desire to learn all I could about music. That curiosity grew into a career spanning live performance, private instruction, and designing the drill & visual programs that bring marching ensembles to life.",
+    "My journey in music has brought me through an eclectic mix of musical experiences, from classical to jazz to rock and much more. I balance my musical education with a variety of knowledge obtained from personal educational endeavors that has made my approach to education one that operates within a 'cross-curricular' framework. I believe that music is a universal language that can be used to connect people from all walks of life, and I strive to create meaningful experiences for my students and audiences alike.",
+    "Away from the stage and the field, I serve as the New Jersey State Director for **Taps for Veterans**, a non-profit that provides live buglers free of charge to perform Taps at military funerals and events. We’re pushing back against the spread of digital recordings, because those who served our country deserve a real, live performance in their honor, not a recording."
+  ],
+  "instrumentsLabel": "Instruments & Voice",
+  "instruments": [
+    "Trumpet",
+    "F Horn",
+    "Brass Ensemble",
+    "Piano",
+    "Composition",
+    "Wind Ensemble",
+    "Jazz Ensemble",
+    "Rock Bands"
+  ],
+  "skillsLabel": "Craft",
+  "skills": [
+    "Drill / Visual Design",
+    "Arranging",
+    "Ensemble Direction",
+    "Music Theory",
+    "Score Study",
+    "Clinics & Adjudication"
+  ],
+  "stats": [
+    {
+      "value": "10+",
+      "label": "Years performing"
+    },
+    {
+      "value": "50+",
+      "label": "Students taught"
+    },
+    {
+      "value": "20+",
+      "label": "Drill programs"
+    },
+    {
+      "value": "∞",
+      "label": "Ideas in motion"
+    }
+  ]
+}

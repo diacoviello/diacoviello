@@ -2,10 +2,14 @@ import { Link } from 'react-router-dom'
 import Reveal from '../../musica/components/Reveal.jsx'
 import Typewriter from '../components/Typewriter.jsx'
 import SocialIcons from '../components/SocialIcons.jsx'
-import { profile, social, projects } from '../data.js'
+import RichText from '../../shared/RichText.jsx'
+import profile from '../../content/techne/profile.json'
+import content from '../../content/techne/home.json'
+import projectsContent from '../../content/techne/projects.json'
 import './Home.css'
 
 const logo = '/images/diablo-symbol.png'
+const { hero, work, cross } = content
 
 export default function Home() {
   return (
@@ -14,13 +18,13 @@ export default function Home() {
         <div className="m-container thome-hero__inner">
           <div className="thome-hero__text">
             <Reveal as="p" className="thome-hero__eyebrow" from="up">
-              {'< Techné / Developer >'}
+              {hero.eyebrow}
             </Reveal>
             <Reveal as="h1" className="thome-hero__name" from="up" delay={0.06}>
               {profile.name}
             </Reveal>
             <Reveal as="p" className="thome-hero__type" from="up" delay={0.12}>
-              I’m&nbsp;
+              {hero.typePrefix}&nbsp;
               <Typewriter words={profile.roles} />
             </Reveal>
             <Reveal as="p" className="thome-hero__tag" from="up" delay={0.18}>
@@ -28,7 +32,7 @@ export default function Home() {
             </Reveal>
             <Reveal className="thome-hero__cta" from="up" delay={0.24}>
               <Link to="/techne/projects" className="m-btn m-btn--primary">
-                View projects
+                {hero.primaryButton}
               </Link>
               <a
                 href={profile.resumeUrl}
@@ -36,11 +40,11 @@ export default function Home() {
                 target="_blank"
                 rel="noreferrer noopener"
               >
-                Resume ↗
+                {hero.resumeButton}
               </a>
             </Reveal>
             <Reveal className="thome-hero__social" from="up" delay={0.3}>
-              <SocialIcons items={social} />
+              <SocialIcons items={profile.social} />
             </Reveal>
           </div>
 
@@ -53,13 +57,13 @@ export default function Home() {
 
       <section className="m-section">
         <div className="m-container">
-          <Reveal as="p" className="m-sec-kicker">Selected work</Reveal>
+          <Reveal as="p" className="m-sec-kicker">{work.kicker}</Reveal>
           <Reveal as="h2" className="m-sec-title" delay={0.05}>
-            A few things I’ve built
+            {work.title}
           </Reveal>
           <div className="m-divider" />
           <div className="m-grid m-grid--3">
-            {projects.slice(0, 3).map((p, i) => (
+            {projectsContent.projects.slice(0, 3).map((p, i) => (
               <Reveal key={p.title} className="m-card thome-proj" from="up" delay={i * 0.08}>
                 <div className="m-card__icon">{'</>'}</div>
                 <h3>{p.title}</h3>
@@ -69,7 +73,7 @@ export default function Home() {
           </div>
           <Reveal className="thome-more">
             <Link to="/techne/projects" className="m-btn m-btn--ghost">
-              See all projects →
+              {work.moreButton}
             </Link>
           </Reveal>
         </div>
@@ -79,14 +83,13 @@ export default function Home() {
         <div className="m-container">
           <Reveal className="thome-cross">
             <div>
-              <h2 className="m-sec-title">Also a musician &amp; drill designer</h2>
+              <h2 className="m-sec-title">{cross.title}</h2>
               <p className="m-lead" style={{ margin: '0.6rem 0 0' }}>
-                The yin to this yang: performance, marching-arts design, and music
-                education live on the La Música side.
+                <RichText text={cross.body} />
               </p>
             </div>
             <Link to="/lamusica" className="m-btn m-btn--ghost thome-cross__btn">
-              Cross to La Música →
+              {cross.button}
             </Link>
           </Reveal>
         </div>

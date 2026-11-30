@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import site from '../../content/musica/site.json'
 
 export default function MusicaFooter() {
   const year = new Date().getFullYear()
@@ -8,8 +9,8 @@ export default function MusicaFooter() {
         <div className="mfooter__brand">
           <span className="mfooter__mark">𝄞</span>
           <div>
-            <strong>David Iacoviello</strong>
-            <p>Musician · Drill Designer · Educator</p>
+            <strong>{site.footerName}</strong>
+            <p>{site.footerTagline}</p>
           </div>
         </div>
 

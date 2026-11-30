@@ -1,18 +1,19 @@
 import Reveal from '../../musica/components/Reveal.jsx'
-import RichText from '../components/RichText.jsx'
-import { projects } from '../data.js'
+import RichText from '../../shared/RichText.jsx'
+import content from '../../content/techne/projects.json'
 import './Projects.css'
+
+const { header, projects } = content
 
 export default function Projects() {
   return (
     <>
       <header className="m-pagehead">
-        <Reveal as="p" className="m-eyebrow">Projects</Reveal>
-        <Reveal as="h1" delay={0.05}>Things I’ve built</Reveal>
+        <Reveal as="p" className="m-eyebrow">{header.eyebrow}</Reveal>
+        <Reveal as="h1" delay={0.05}>{header.title}</Reveal>
         <div className="m-divider" />
         <Reveal as="p" className="m-lead" delay={0.1}>
-          A selection of web apps, tools, and experiments, many at the
-          intersection of code and music.
+          <RichText text={header.lead} />
         </Reveal>
       </header>
 

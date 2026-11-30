@@ -1,0 +1,23 @@
+{
+  "header": {
+    "eyebrow": "Education",
+    "title": "Where I learned the craft",
+    "lead": "A full-stack certification on top of a music degree; code and composition, side by side."
+  },
+  "items": [
+    {
+      "date": "Jan 2021 – Apr 2021",
+      "title": "2U Bootcamp — Full-Stack Development",
+      "org": "Rutgers University, New Brunswick, NJ",
+      "detail": "Certified in Full-Stack Web Development.",
+      "icon": "/images/techne/education/Rutgers.png"
+    },
+    {
+      "date": "Sep 2006 – May 2012",
+      "title": "B.M. Music Education, minor in Philosophy",
+      "org": "William Paterson University, Wayne, NJ",
+      "detail": "GPA 3.8",
+      "icon": "/images/techne/education/wpu.png"
+    }
+  ]
+}

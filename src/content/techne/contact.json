@@ -1,0 +1,17 @@
+{
+  "header": {
+    "eyebrow": "Contact",
+    "title": "Let’s build something",
+    "lead": "Roles, freelance work, or a project you want a second pair of hands on; I’d like to hear about it."
+  },
+  "aside": {
+    "title": "Get in touch",
+    "body": "Send a message with the form, or find me on LinkedIn and GitHub."
+  },
+  "topics": [
+    "Job opportunity",
+    "Freelance project",
+    "Collaboration",
+    "Something else"
+  ]
+}

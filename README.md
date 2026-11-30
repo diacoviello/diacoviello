@@ -65,8 +65,27 @@ Local dev: copy `.dev.vars.example` to `.dev.vars`. `npm run dev` runs the
 Worker locally, and uses Cloudflare's always-pass Turnstile test keys unless
 you set real ones.
 
-## Content
+## Editing content (admin page)
 
-- **Techné** content lives in [`src/techne/data.js`](src/techne/data.js).
-- **La Música** copy currently uses placeholders — edit the page files under
-  [`src/musica/pages/`](src/musica/pages/).
+All page text and lists live in JSON files under [`src/content/`](src/content/)
+(`musica/*.json` and `techne/*.json`, one per page). Edit them with the local
+admin page instead of touching code:
+
+```bash
+npm run dev                      # then open http://localhost:5173/admin
+```
+
+- Pick a page in the sidebar, edit the form, and **Save** (or Cmd/Ctrl+S).
+  The site in your other tab updates right away.
+- Text fields marked "Supports **bold**…" accept `**bold**`, `*italic*` and
+  `[link text](/lamusica/contact)` (links starting with `/` stay on the site;
+  others open in a new tab).
+- Image fields can pick an existing file from `public/images/` or upload a new one.
+- **Deploy…** runs `npm run deploy` for you, and can first commit just
+  `src/content` and `public/images` to git (it doesn't push).
+
+The admin page only exists under `npm run dev`. It's backed by the dev-server
+plugin in [`tools/content-admin-plugin.js`](tools/content-admin-plugin.js), and
+none of it is included in the production build. Labels, help text and
+"Add entry" templates are in [`src/admin/schema.js`](src/admin/schema.js). A new
+field added to a content JSON file shows up in the form automatically.
