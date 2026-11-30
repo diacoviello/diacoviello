@@ -1,0 +1,23 @@
+{
+  "header": {
+    "eyebrow": "Experience",
+    "title": "Building & shipping",
+    "lead": "Hands-on development work from production software to community-driven open-source projects."
+  },
+  "items": [
+    {
+      "role": "Development Intern",
+      "org": "Accesso",
+      "type": "Part-time",
+      "date": "07/2022 – Present",
+      "body": "Assist in the development and maintenance of software being built, and help create intuitive, effective documentation for the projects."
+    },
+    {
+      "role": "Production Support Engineer",
+      "org": "Accesso",
+      "type": "Full-time",
+      "date": "03/2023 – Present",
+      "body": "Assist in providing technical support for production systems. This includes troubleshooting issues, performing maintenance tasks, and collaborating with development teams to resolve problems."
+    }
+  ]
+}

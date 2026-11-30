@@ -1,0 +1,32 @@
+{
+  "header": {
+    "eyebrow": "About",
+    "title": "A bit about me",
+    "lead": "Full-stack developer, lifelong musician, and perpetual learner."
+  },
+  "image": "/images/techne/about/SKP_2301.jpg",
+  "imageAlt": "David Iacoviello",
+  "paragraphs": [
+    "Hello, and welcome to my developer portfolio.",
+    "I attended Rutgers Coding Bootcamp in 2021 and received my certification for **Full-Stack Web Development**. Since then, I have continued working to learn as much as I can involving development, coding, and emerging technologies. I am currently working as a **Production Support Engineer** at **accesso Technology Group**, where I provide technical support for production systems, troubleshoot issues, and collaborate with development teams to resolve problems.",
+    "My technical foundation spans multiple languages including **JavaScript, Java, and Python**, with fluency in **MySQL and SQL databases**. I am experienced with modern cloud platforms like **AWS** and actively exploring artificial intelligence tools including **Claude and ChatGPT**. Alongside my technical abilities, I am fluent in music software and GIMP for photo editing. I am passionate about continuously learning and tackling new challenges in technology and music."
+  ],
+  "skillsLabel": "Skills & Tools",
+  "skills": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "React",
+    "Node.js",
+    "HTML & CSS",
+    "MySQL",
+    "SQL",
+    "AWS",
+    "REST APIs",
+    "Git / GitHub",
+    "Claude & ChatGPT",
+    "Material UI",
+    "Music Software",
+    "GIMP"
+  ]
+}

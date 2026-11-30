@@ -1,0 +1,142 @@
+{
+  "header": {
+    "eyebrow": "Projects",
+    "title": "Things I’ve built",
+    "lead": "A selection of web apps, tools, and experiments, many at the intersection of code and music."
+  },
+  "projects": [
+    {
+      "title": "Ocarina Note Charts",
+      "image": "/images/techne/projects/ocarina-note-charts.png",
+      "body": "Interactive note and fingering charts for the ocarina in *The Legend of Zelda: Ocarina of Time* on Nintendo Switch 2. It maps all 19 pitches (45 inputs) with reference tones, gives fingerings for all 12 major keys, and has a Song Builder that plays back melodies using notes recorded from the game.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Web Audio"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/diacoviello/LoZ-Ocarina-Note-Charts"
+        },
+        {
+          "text": "Live",
+          "href": "https://diacoviello.github.io/LoZ-Ocarina-Note-Charts/#note-chart"
+        }
+      ]
+    },
+    {
+      "title": "The Hatch Timer",
+      "image": "/images/techne/projects/The-Hatch-Timer.png",
+      "body": "The countdown timer from the TV show *LOST*, built with vanilla HTML/CSS/JavaScript. Every 108 minutes the button must be pushed — cosplay as Desmond, Locke, or Jack and see what happens if you miss it.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/diacoviello/The_Hatch_Computer"
+        },
+        {
+          "text": "Live",
+          "href": "https://diacoviello.github.io/The_Hatch_Computer/"
+        }
+      ]
+    },
+    {
+      "title": "Metronome",
+      "image": "/images/techne/projects/metronome.png",
+      "body": "An in-browser metronome for practice, with a responsive range slider, manual tap-tempo buttons, and dynamic tempo indicators.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Materialize",
+        "JavaScript",
+        "Timer.js"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/diacoviello/metronome"
+        },
+        {
+          "text": "Live",
+          "href": "https://diacoviello.github.io/metronome/"
+        }
+      ]
+    },
+    {
+      "title": "ImgSaverCSV",
+      "image": "/images/techne/projects/python-logo.jpg",
+      "body": "A Python script that reads URL links from a .csv file and downloads them into a chosen directory, naming each file from the matching row.",
+      "tags": [
+        "Python",
+        "Pandas",
+        "urllib",
+        "Anaconda"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/diacoviello/ImgSaverCSV"
+        }
+      ]
+    },
+    {
+      "title": "MyConcerts",
+      "image": "/images/techne/projects/concertsHomepage.png",
+      "body": "A concert-attendance tracker built in React. Log in to track favorite artists, see upcoming concerts, and view charts of previously attended shows. *Note: no longer live (expired API keys).*",
+      "tags": [
+        "React",
+        "Material UI",
+        "JavaScript"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/zpinson/concertapp"
+        }
+      ]
+    },
+    {
+      "title": "Team Generator",
+      "image": "/images/techne/projects/teamgeneratorimg.png",
+      "body": "A program that generates team-member profile ID cards and renders them to a page.",
+      "tags": [
+        "JavaScript",
+        "Node",
+        "npm"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/diacoviello/TeamProfileGen"
+        }
+      ]
+    },
+    {
+      "title": "My Weather Dashboard",
+      "image": "/images/techne/projects/weatherDash.png",
+      "body": "Find the weather in major cities with a 5-day forecast, icon display, and data from the OpenWeather API. Searched cities are saved to local storage for quick recall.",
+      "tags": [
+        "JavaScript",
+        "Node",
+        "npm",
+        "APIs"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/diacoviello/Weather"
+        },
+        {
+          "text": "Live",
+          "href": "https://diacoviello.github.io/Weather/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "header": {
+    "eyebrow": "About",
+    "quote": "\"Without music, life would be a mistake.\"",
+    "quoteAuthor": "Nietzsche",
+    "lead": "Performer, designer, teacher, lifelong learner."
+  },
+  "chapters": [
+    {
+      "year": "The Beginning",
+      "title": "My First Trumpet",
+      "body": "It began in the 3ʳᵈ grade with an old hand-me-down trumpet from my uncle and a hunger to learn everything I could about music. Though my disctrict's instrumental program didn't start until 5ᵗʰ grade, my uncle who was a music educator gave me a copy of the Miles Davis album *Kind of Blue* and that sparked my interest in the trumpet."
+    },
+    {
+      "year": "Formative years",
+      "title": "The Learning Experience",
+      "body": "In the years following, I participated in many educational opportunities both in public school as well as honor's ensembles throughout the area. My private instruction continued for many years helping me to find the balance of individual performance and its contribution to ensembles as a whole."
+    },
+    {
+      "year": "The Field",
+      "title": "Finding the marching arts",
+      "body": "Marching band reframed everything. Here, music wasn’t just heard, it was seen. Visual design, drill, and choreography became as important to me as the notes themselves through my performance in high school marching band as well as drum corps throughout the area."
+    },
+    {
+      "year": "The Craft",
+      "title": "From performer to designer",
+      "body": "Years of performing became years of designing. I learned to chart drill, arrange for ensembles, and shape a show’s emotional arc from the first downbeat to the closing hit."
+    },
+    {
+      "year": "Today",
+      "title": "Performing, designing, giving back",
+      "body": "Now I split my time between the stage, the design table, and the classroom as well as I serve as New Jersey State Director for Taps for Veterans, honoring those who served with live Taps. It’s all one thing: passing on the discipline, creativity, and meaning that music gave me."
+    }
+  ],
+  "closingQuote": "\"Perfection is not attainable, but if we chase perfection we can catch excellence.\" - *Vince Lombardi*"
+}

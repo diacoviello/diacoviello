@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "eyebrow": "About",
+    "quote": "\"Music is the movement of sound to reach the soul for the  education of its virtue\"",
+    "quoteAuthor": "Aristotle",
+    "lead": "My name is David Iacoviello and I'm a professional musician and educator. I hold a B.M. degree in Music Education with my main instrument being Trumpet, and have a plethora of experience in the marching arts as well as marching band show design. Whether you are looking for individual instruction, concert ensemble instruction, marching ensemble instruction/design, I am a qualified and enthusiastic individual who can be a powerful resource to help all pursuits in musicianship & performance.",
+    "primaryButton": "Explore my work",
+    "secondaryButton": "About me"
+  },
+  "marquee": [
+    "Performer",
+    "Drill Designer",
+    "Music Educator",
+    "Arranger",
+    "Clinician",
+    "Marching Arts Instruction",
+    "Consultant"
+  ],
+  "highlights": {
+    "kicker": "What I do",
+    "title": "Three disciplines, one voice",
+    "cards": [
+      {
+        "icon": "𝄞",
+        "title": "Performance",
+        "body": "A versatile performer with many years performing live on stage with orchestras and wind ensembles from concert halls to the competitive field."
+      },
+      {
+        "icon": "♪",
+        "title": "Private Instruction",
+        "body": "Private lessons/tutoring as well as classroom instruction that builds musicianship from the fundamentals through collegiate level."
+      },
+      {
+        "icon": "𝄵",
+        "title": "Marching Instruction",
+        "body": "I offer marching band instruction as well as consultations related to all areas of the marching arts (marching basics/technique, ensemble performance, etc.)."
+      },
+      {
+        "icon": "✎",
+        "title": "Drill Design",
+        "body": "Custom marching band drill and visual programs tailored to each ensemble’s unique show theme and skill level."
+      }
+    ]
+  },
+  "cross": {
+    "title": "Looking for the developer?",
+    "body": "Software engineering, projects, and technical work live on the Techné side.",
+    "button": "Cross to Techné →"
+  }
+}
