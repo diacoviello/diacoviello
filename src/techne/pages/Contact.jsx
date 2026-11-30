@@ -1,35 +1,36 @@
 import Reveal from '../../musica/components/Reveal.jsx'
 import ContactForm from '../../shared/contact/ContactForm.jsx'
 import SocialIcons from '../components/SocialIcons.jsx'
-import { social } from '../data.js'
+import RichText from '../../shared/RichText.jsx'
+import profile from '../../content/techne/profile.json'
+import content from '../../content/techne/contact.json'
 
-const TOPICS = ['Job opportunity', 'Freelance project', 'Collaboration', 'Something else']
+const { header, aside, topics } = content
 
 export default function Contact() {
   return (
     <>
       <header className="m-pagehead">
-        <Reveal as="p" className="m-eyebrow">Contact</Reveal>
-        <Reveal as="h1" delay={0.05}>Let&rsquo;s build something</Reveal>
+        <Reveal as="p" className="m-eyebrow">{header.eyebrow}</Reveal>
+        <Reveal as="h1" delay={0.05}>{header.title}</Reveal>
         <div className="m-divider" />
         <Reveal as="p" className="m-lead" delay={0.1}>
-          Roles, freelance work, or a project you want a second pair of hands
-          on; I&rsquo;d like to hear about it.
+          <RichText text={header.lead} />
         </Reveal>
       </header>
 
       <section className="m-section" style={{ paddingTop: 0 }}>
         <div className="m-container contact-layout">
           <Reveal className="contact-aside" from="left">
-            <h2>Get in touch</h2>
+            <h2>{aside.title}</h2>
             <p>
-              Send a message with the form, or find me on LinkedIn and GitHub.
+              <RichText text={aside.body} />
             </p>
-            <SocialIcons items={social} />
+            <SocialIcons items={profile.social} />
           </Reveal>
 
           <Reveal from="up" delay={0.08}>
-            <ContactForm site="techne" topics={TOPICS} />
+            <ContactForm site="techne" topics={topics} />
           </Reveal>
         </div>
       </section>

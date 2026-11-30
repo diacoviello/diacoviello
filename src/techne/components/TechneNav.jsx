@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { profile } from '../data.js'
+import profile from '../../content/techne/profile.json'
 import './TechneNav.css'
 
 const logo = '/images/diablo-symbol.png'

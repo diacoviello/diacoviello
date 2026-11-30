@@ -1,27 +1,17 @@
 import { Link } from 'react-router-dom'
 import Reveal from '../components/Reveal.jsx'
 import QuoteBlock from '../components/QuoteBlock.jsx'
+import RichText from '../../shared/RichText.jsx'
+import content from '../../content/musica/home.json'
 import './Home.css'
 
 const logo = '/images/diablo-symbol.png'
 
-const HIGHLIGHTS = [
-  {
-    icon: '𝄞',
-    title: 'Performance',
-    body: 'A versatile performer with years on stage, from concert halls to the competitive field.',
-  },
-  {
-    icon: '✎',
-    title: 'Drill Design',
-    body: 'Custom marching band drill and visual programs tailored to each ensemble’s story and skill.',
-  },
-  {
-    icon: '♪',
-    title: 'Education',
-    body: 'Private lessons and classroom instruction that build musicianship from the fundamentals up.',
-  },
-]
+const { hero, marquee, highlights, cross } = content
+
+// Marquee words, joined with non-breaking spaces so each stays on one line.
+const nb = (str) => str.replace(/ /g, '\u00a0')
+const MARQUEE = marquee.map(nb).join('\u00a0·\u00a0') + '\u00a0·\u00a0'
 
 export default function Home() {
   return (
@@ -29,23 +19,17 @@ export default function Home() {
       <section className="home-hero">
         <div className="m-container home-hero__inner">
           <div className="home-hero__text">
-            <Reveal as="p" className="m-eyebrow">About</Reveal>
-            <QuoteBlock
-              as="h1"
-              quote={ '"Music is the movement of sound to reach the soul for the  education of its virtue"' }
-              author="Aristotle"
-            />
+            <Reveal as="p" className="m-eyebrow">{hero.eyebrow}</Reveal>
+            <QuoteBlock as="h1" quote={hero.quote} author={hero.quoteAuthor} />
             <Reveal as="p" className="home-hero__lead" from="up" delay={0.16}>
-              I’m David Iacoviello, a professional musician, marching-arts drill
-              designer, and educator. This is where performance, pedagogy, and
-              visual design meet.
+              <RichText text={hero.lead} />
             </Reveal>
             <Reveal className="home-hero__cta" from="up" delay={0.24}>
               <Link to="/lamusica/experience" className="m-btn m-btn--primary">
-                Explore my work
+                {hero.primaryButton}
               </Link>
               <Link to="/lamusica/about" className="m-btn m-btn--ghost">
-                About me
+                {hero.secondaryButton}
               </Link>
             </Reveal>
           </div>
@@ -59,9 +43,7 @@ export default function Home() {
         <div className="home-hero__marquee" aria-hidden="true">
           <div className="home-hero__marquee-track">
             {Array.from({ length: 2 }).map((_, i) => (
-              <span key={i}>
-                Performer&nbsp;·&nbsp;Drill&nbsp;Designer&nbsp;·&nbsp;Music&nbsp;Educator&nbsp;·&nbsp;Arranger&nbsp;·&nbsp;Clinician&nbsp;·&nbsp;
-              </span>
+              <span key={i}>{MARQUEE}</span>
             ))}
           </div>
         </div>
@@ -69,17 +51,17 @@ export default function Home() {
 
       <section className="m-section">
         <div className="m-container">
-          <Reveal as="p" className="m-sec-kicker">What I do</Reveal>
+          <Reveal as="p" className="m-sec-kicker">{highlights.kicker}</Reveal>
           <Reveal as="h2" className="m-sec-title" delay={0.05}>
-            Three disciplines, one voice
+            {highlights.title}
           </Reveal>
           <div className="m-divider" />
           <div className="m-grid m-grid--3">
-            {HIGHLIGHTS.map((h, i) => (
+            {highlights.cards.map((h, i) => (
               <Reveal key={h.title} className="m-card" from="up" delay={i * 0.08}>
                 <div className="m-card__icon">{h.icon}</div>
                 <h3>{h.title}</h3>
-                <p>{h.body}</p>
+                <p><RichText text={h.body} /></p>
               </Reveal>
             ))}
           </div>
@@ -90,14 +72,13 @@ export default function Home() {
         <div className="m-container">
           <Reveal className="home-cta">
             <div>
-              <h2 className="m-sec-title">Looking for the developer?</h2>
+              <h2 className="m-sec-title">{cross.title}</h2>
               <p className="m-lead" style={{ margin: '0.6rem 0 0' }}>
-                The yang to this yin — software engineering, projects, and
-                technical work live on the Techné side.
+                <RichText text={cross.body} />
               </p>
             </div>
             <Link to="/techne" className="m-btn m-btn--ghost home-cta__btn">
-              Cross to Techné →
+              {cross.button}
             </Link>
           </Reveal>
         </div>

@@ -1,48 +1,12 @@
 import { useState, useEffect } from 'react'
 import { createPortal } from 'react-dom'
-import { Link } from 'react-router-dom'
 import Reveal from '../components/Reveal.jsx'
 import QuoteBlock from '../components/QuoteBlock.jsx'
+import RichText from '../../shared/RichText.jsx'
+import content from '../../content/musica/resources.json'
 import './Resources.css'
 
-// Paste a quote here to show it under the page title (leave empty to hide).
-const QUOTE = ''
-const QUOTE_AUTHOR = ''
-
-const DRILL = [
-  {
-    title: '"Disarray" — Full Show',
-    meta: 'Mahwah Marching Thunderbirds · 2016',
-    body: 'A Class: "Disarray" is a show title playing off one of the main musical themes "Dis Irae"',
-    tag: 'Full Show video',
-    youtube: 'DZiOiexBSWc',
-  },
-  {
-    title: '"Wonder" - Opener',
-    meta: 'Riverdell High School · 2022',
-    body: 'Exhibition Class: Show music includes music by Stevie Wonder.',
-    tag: 'Opener video',
-    youtube: '7hyN5KdFt0Q',
-  },
-  {
-    title: '"Ragnarok" — Full Show',
-    meta: 'Wayne Valley HS · 2022',
-    body: 'Open Class State Champions: This show explores the Norse mythology of Ragnarok, the end of the world.',
-    tag: 'Full Show video',
-    youtube: '6rvSjQOJSeI',
-  },
-  {
-    title: '"Nova" — Full Show',
-    meta: 'Wayne Valley HS · 2021',
-    body: 'Open Class State Champions: This show explores the concept of a supernova, the death of a star. The band had no colorguard members this year, so we had to get creative...',
-    tag: 'Full Show video',
-    youtube: 'RN6oH_5aU8k',
-  },
-]
-
-// Add performance recordings here — the Performances section below appears
-// automatically once this array has at least one entry.
-const PERFORMANCES = []
+const { header, drill, performances } = content
 
 function MediaCard({ item, accent, onPlay }) {
   const hasVideo = Boolean(item.youtube)
@@ -72,7 +36,7 @@ function MediaCard({ item, accent, onPlay }) {
       <div className="res-card__body">
         <h3>{item.title}</h3>
         <p className="res-card__meta">{item.meta}</p>
-        <p>{item.body}</p>
+        <p><RichText text={item.body} /></p>
       </div>
     </article>
   )
@@ -118,14 +82,10 @@ export default function Resources() {
   return (
     <>
       <header className="m-pagehead">
-        <Reveal as="p" className="m-eyebrow">About</Reveal>
-        <QuoteBlock
-          as="h1"
-          quote={ '“Music in the soul can be heard by the universe.”' }
-          author="Lao Tzu"
-        />
-        <Reveal as="p" className="m-lead" delay={ 0.1 }>
-          Performer, designer, teacher, lifelong learner.
+        <Reveal as="p" className="m-eyebrow">{header.eyebrow}</Reveal>
+        <QuoteBlock as="h1" quote={header.quote} author={header.quoteAuthor} />
+        <Reveal as="p" className="m-lead" delay={0.1}>
+          <RichText text={header.lead} />
         </Reveal>
       </header>
 
@@ -135,14 +95,14 @@ export default function Resources() {
             <Reveal className="m-subhead">
               <span className="m-subhead__num">01</span>
               <div>
-                <h2>Drill Design Examples</h2>
+                <h2>{drill.title}</h2>
                 <p className="m-sec-kicker" style={{ marginTop: '0.4rem', color: 'var(--ink-dim)' }}>
-                  Full shows &amp; features I designed
+                  <RichText text={drill.lead} />
                 </p>
               </div>
             </Reveal>
             <div className="m-grid m-grid--3">
-              {DRILL.map((item, i) => (
+              {drill.items.map((item, i) => (
                 <Reveal key={item.title} from="up" delay={i * 0.08}>
                   <MediaCard item={item} accent="gold" onPlay={setActive} />
                 </Reveal>
@@ -150,19 +110,19 @@ export default function Resources() {
             </div>
           </div>
 
-          {PERFORMANCES.length > 0 && (
+          {performances.items.length > 0 && (
             <div className="m-subsection" id="performances">
               <Reveal className="m-subhead">
                 <span className="m-subhead__num">02</span>
                 <div>
-                  <h2>Performances</h2>
+                  <h2>{performances.title}</h2>
                   <p className="m-sec-kicker" style={{ marginTop: '0.4rem', color: 'var(--ink-dim)' }}>
-                    Live recordings from stage and field
+                    <RichText text={performances.lead} />
                   </p>
                 </div>
               </Reveal>
               <div className="m-grid m-grid--3">
-                {PERFORMANCES.map((item, i) => (
+                {performances.items.map((item, i) => (
                   <Reveal key={item.title} from="up" delay={i * 0.08}>
                     <MediaCard item={item} accent="cyan" onPlay={setActive} />
                   </Reveal>
@@ -173,8 +133,7 @@ export default function Resources() {
 
           <Reveal className="res-note">
             <p>
-              Want drill design for your ensemble, or a custom arrangement?{' '}
-              <Link to="/lamusica/contact">Get in touch →</Link>
+              <RichText text={content.note} />
             </p>
           </Reveal>
         </div>
