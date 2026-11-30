@@ -1,6 +1,6 @@
 {
   "hero": {
-    "eyebrow": "",
+    "eyebrow": "Welcome!",
     "quote": "\"Music is the movement of sound to reach the soul for the  education of its virtue\"",
     "quoteAuthor": "Aristotle",
     "lead": "My name is David Iacoviello and I'm a professional musician and educator. I hold a B.M. degree in Music Education with my main instrument being Trumpet, and have a plethora of experience in the marching arts as well as marching band show design. Whether you are looking for individual instruction, concert ensemble instruction, marching ensemble instruction/design, I am a qualified and enthusiastic individual who can be a powerful resource to help all pursuits in musicianship & performance.",
@@ -17,8 +17,8 @@
     "Consultant"
   ],
   "highlights": {
-    "kicker": "What I do",
-    "title": "",
+    "kicker": "",
+    "title": "What I do",
     "cards": [
       {
         "icon": "𝄞",
